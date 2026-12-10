@@ -97,7 +97,7 @@ export default function App() {
           <div className="absolute -inset-5 rounded-[2.5rem] bg-gradient-to-br from-fiixxgold/24 via-sky-400/12 to-transparent blur-2xl" />
           <div className="relative overflow-hidden rounded-[2.5rem] border border-white/12 bg-deepsea shadow-aura">
             <div className="aspect-[4/4.7] sm:aspect-[4/4.35]">
-              <AvatarCanvas mood={mood} imageSrc={`${import.meta.env.BASE_URL}assets/bruce-portrait.png`} />
+              <AvatarCanvas mood={mood} imageSrc={`${import.meta.env.BASE_URL}assets/bruce-portrait.webp`} />
             </div>
             <div className="absolute inset-x-0 bottom-0 border-t border-white/10 bg-gradient-to-t from-midnight via-midnight/82 to-transparent px-6 pb-5 pt-20">
               <div className="flex flex-wrap items-end justify-between gap-4">
